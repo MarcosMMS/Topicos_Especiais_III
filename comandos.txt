@@ -1,0 +1,32 @@
+# Navegue para o diretório aulaSpring
+cd aulaSpring
+
+# Suba o PostgreSQL com Docker
+docker-compose up -d
+
+---
+
+# Navegue para o projeto backend
+cd aulaSpring/projeto
+
+# Execute o Spring Boot
+./mvnw spring-boot:run
+# ou no Windows:
+mvnw.cmd spring-boot:run
+
+---
+
+# Abra um NOVO terminal
+cd aulaSpring/frontend
+
+# Instale as dependências
+npm install
+
+# Execute o frontend
+npm run dev
+
+---
+
+🌐 Passo 4: Acessar a Aplicação
+Abra seu navegador
+Acesse: http://localhost:3000
